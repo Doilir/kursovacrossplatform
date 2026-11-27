@@ -1,0 +1,48 @@
+name: calorie_tracker
+description: Застосунок для обліку спожитих калорій (курсова робота, Flutter + Firebase).
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+  fl_chart: ^0.69.0
+  intl: ">=0.19.0 <1.0.0"
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.1
+  flutter_native_splash: ^2.4.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon/logo.png
+
+# Генерація іконки застосунку: dart run flutter_launcher_icons
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon/icon.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#C55104"
+  adaptive_icon_foreground: "assets/icon/icon_foreground.png"
+
+# Генерація нативного splash screen: dart run flutter_native_splash:create
+flutter_native_splash:
+  color: "#C55104"
+  image: assets/icon/splash_logo.png
+  android_12:
+    color: "#C55104"
+    image: assets/icon/splash_logo.png
